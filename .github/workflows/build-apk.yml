@@ -8,6 +8,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: FloatingBelajar_Android_v1_4_Source/FloatingBelajarAndroid
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
@@ -28,5 +31,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: FloatingBelajar-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: FloatingBelajar_Android_v1_4_Source/FloatingBelajarAndroid/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
