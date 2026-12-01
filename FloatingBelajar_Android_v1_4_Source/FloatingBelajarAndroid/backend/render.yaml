@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: floatingbelajar-ai
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: APP_API_TOKEN
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-6.2-sol
