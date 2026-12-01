@@ -164,7 +164,7 @@ class FloatingService : Service() {
         content.addView(hint)
 
         val endpoint = EditText(this).apply {
-            hint = "URL backend AI, contoh https://domainmu/api/solve"
+            this.hint = "URL backend AI, contoh https://domainmu/api/solve"
             textSize = 12f
             setTextColor(Color.WHITE)
             setHintTextColor(Color.GRAY)
@@ -176,7 +176,7 @@ class FloatingService : Service() {
         content.addView(endpoint)
 
         val accessToken = EditText(this).apply {
-            hint = "Token aplikasi (samakan dengan APP_API_TOKEN di server)"
+            this.hint = "Token aplikasi (samakan dengan APP_API_TOKEN di server)"
             textSize = 12f
             setTextColor(Color.WHITE)
             setHintTextColor(Color.GRAY)
@@ -190,7 +190,7 @@ class FloatingService : Service() {
         content.addView(accessToken, tokenParams)
 
         val question = EditText(this).apply {
-            hint = "Tulis atau tempel soal di sini…"
+            this.hint = "Tulis atau tempel soal di sini…"
             setText(draftQuestion)
             textSize = 14f
             setTextColor(Color.WHITE)
